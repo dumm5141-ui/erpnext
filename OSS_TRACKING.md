@@ -18,3 +18,6 @@ Tracking only; never merge this branch or base contribution PRs on it.
 ## 2026-12-04 — initial screening
 - Initial open unassigned issue search identified collaborator-authored #69656 (payment email feedback), #67748 (missing available-for-use date), and other finance/accounting candidates. Review issue and PR timelines, scope and Frappe test environment; none selected.
 - No implementation or PR submitted; initial scan only.
+
+## 2026-12-04 — follow-up screening
+- #69656 is open/unassigned, no comments or PR found during screening; inspected current payment_request.py, .js and test suite. Server enqueues without checking recipient; client labels request success as email sent. However .github/CONTRIBUTING.md and PR template explicitly require vouched users; dumm5141-ui is absent from .github/VOUCHED.td. Do not submit unless vouched. #67748 covered by #70038.
