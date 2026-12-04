@@ -14,3 +14,7 @@ Tracking only; never merge this branch or base contribution PRs on it.
 
 ## Log
 - 2026-12-04: Upstream parent verified; tracking initialized. No new contribution submitted.
+
+## 2026-12-04 — initial screening
+- Initial open unassigned issue search identified collaborator-authored #69656 (payment email feedback), #67748 (missing available-for-use date), and other finance/accounting candidates. Review issue and PR timelines, scope and Frappe test environment; none selected.
+- No implementation or PR submitted; initial scan only.
